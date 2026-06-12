@@ -1,0 +1,9 @@
+method,Label,View1,View2,View3
+Single_B1,global,1.0,0.0,0.0
+Single_B2,global,0.0,1.0,0.0
+Single_B3,global,0.0,0.0,1.0
+Global_best,global,0.504,0.0716,0.4245
+Label_best,L0,0.2696,0.3315,0.3989
+Label_best,L1,0.2803,0.2191,0.5005
+Global_alt,global,0.3327,0.0013,0.666
+Global_nostab,global,0.2242,0.0,0.7758
